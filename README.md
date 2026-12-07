@@ -31,7 +31,10 @@ Procedure
 •	Regulated output 
 •	Load voltage 
 ________________________________________
-Observation
+
+Circuit diagram:
+
+<img width="818" height="408" alt="image" src="https://github.com/user-attachments/assets/5df191f5-5f87-4baa-8282-2a97aa43fbe9" />
 
 
 
@@ -46,7 +49,11 @@ The output of the bridge rectifier is observed. The waveform is a pulsating DC w
 The smoothing capacitor is connected across the rectifier output. The capacitor reduces the variations in the rectified waveform and produces a smoother DC output.
 5. Stable Regulated DC Output
 The Zener diode regulator and load are connected. A stable regulated DC output is obtained at the load.
-________________________________________
+
+Mark splitup:
+
+<img width="816" height="386" alt="image" src="https://github.com/user-attachments/assets/213b6d49-44f2-4c59-bcdf-c7c3483c4530" />
+
 Result
 
 
